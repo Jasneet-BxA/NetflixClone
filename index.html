@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Streaming Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div id="logo">
+            <img src="assets/logo1.png" alt="">
+        </div>
+        <div class="header-links">
+            <ul>
+                <a href="#hero"><li>Home</li></a>
+                <a href="#movies"><li>Movies</li></a>
+                <a href="#faqs"><li>FAQs</li></a>
+                <a href="#subscribe"><li>Subscribe</li></a>
+            </ul>
+        </div>
+    </header>
+    <section class="hero-carousel">
+  <div class="carousel-container" id="carousel">
+    <div class="carousel-slide active">
+      <img src="assets/money-heist.avif" alt="Hero 1" />
+      <div class="carousel-content">
+        <h1>Watch The Best Shows</h1>
+        <p>Unlimited entertainment at your fingertips.</p>
+      </div>
+    </div>
+    <div class="carousel-slide">
+      <img src="assets/demon-slayer.webp" alt="Hero 2" />
+      <div class="carousel-content">
+      </div>
+    </div>
+    <div class="carousel-slide">
+      <img src="assets/breaking bad.jpg" alt="Hero 2" />
+      <div class="carousel-content">
+        <h1>New Releases Weekly</h1>
+        <p>Discover what's trending now.</p>
+      </div>
+    </div>
+    <button class="carousel-nav prev">&#10094;</button>
+    <button class="carousel-nav next">&#10095;</button>
+  </div>
+</section>
+<section id="movies">
+    <h2 class="section-heading">Movies</h2>
+  <div class="movies-grid" id="movies-grid">
+    <!-- Movie cards will be inserted here dynamically -->
+  </div>
+</section>
+<section id="faqs">
+    <h2 class="faqs-heading">FAQs</h2>
+    <div class="faq-container">
+        
+    <div class="faq">
+      <div class="faq-question">How much does it cost?</div>
+      <div class="faq-answer">
+        Watch it on your smartphone, tablet, Smart TV, laptop, or streaming device, all for one low fixed monthly fee. Plans range from ₹149 to ₹649 a month.
+      </div>
+    </div>
+    <div class="faq">
+      <div class="faq-question">Where can I watch?</div>
+      <div class="faq-answer">
+        You can watch anywhere, anytime, on an unlimited number of devices. Sign in with your Netflix account to watch instantly on the web or on any device.
+      </div>
+    </div>
+    <div class="faq">
+      <div class="faq-question">Can I cancel anytime?</div>
+      <div class="faq-answer">
+        Yes, Netflix is flexible. There are no contracts and no commitments. You can easily cancel your account online in two clicks.
+      </div>
+    </div>
+  </div>
+</section>
+<section id="subscribe">
+    <section class="subscribe-section">
+  <div class="subscribe-container">
+    <h2>Subscribe to our Newsletter</h2>
+    <form id="subscribe-form">
+      <input type="email" id="email" placeholder="Enter your email" required />
+      <button type="submit">Subscribe</button>
+    </form>
+    <p id="subscribe-message"></p>
+  </div>
+</section>
+
+</section>
+    <footer class="footer">
+  <div class="footer-container">
+    <div class="footer-sections">
+      <div class="footer-section">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#movies">Movies</a></li>
+          <li><a href="#faqs">FAQs</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Terms of Use</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Follow Us</h4>
+        <ul>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">Twitter</a></li>
+        </ul>
+      </div>
+      <div class="footer-logo">
+        <img src="assets/logo1.png" alt="Netflix Logo" />
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2025 Netflix Clone. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+<script src="script.js"></script>
+</html>
